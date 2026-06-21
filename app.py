@@ -60,8 +60,8 @@ def get_cookies_from_browser():
 
         page.wait.url_change('auth.gdmec.edu.cn', timeout=10)
         page.ele('text=账号登录').click()
-        page.ele('tag:input@@name=username').input('')#填写你的账号
-        page.ele('tag:input@@name=password').input('')#你的密码
+        page.ele('tag:input@@name=username').input('你的学号') # 填写你的账号
+        page.ele('tag:input@@name=password').input('你的密码') # 你的密码
         page.ele('xpath://*[@id="login-submit"]').click()
         time.sleep(2)
         try:
